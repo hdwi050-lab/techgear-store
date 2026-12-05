@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGear.ID — Smart Gear, Smarter Prices</title>
+    <meta name="description" content="Toko elektronik terlengkap — smartphone, laptop, aksesoris, dan peralatan tech berkualitas dengan harga terbaik.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-bolt"></i>
+                <span>TechGear<span>.ID</span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#bestsellers" class="nav-link">Best Sellers</a></li>
+                <li><a href="#categories" class="nav-link">Kategori</a></li>
+                <li><a href="#new" class="nav-link">New Arrivals</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#reviews" class="nav-link">Ulasan</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-icon-btn" aria-label="Search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="nav-icon-btn cart-btn" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-tag">
+                <span class="pulse-dot"></span>
+                NEW COLLECTION 2026
+            </div>
+            <h1 class="hero-title">
+                Smart Gear.<br>
+                <span class="gradient-text">Smarter Prices.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Nikmati layanan dan hasil terbaik dari tim yang bisa kamu andalkan.
+                Produk berkualitas, harga bersaing, garansi resmi.
+            </p>
+            <div class="hero-buttons">
+                <a href="#bestsellers" class="btn btn-primary">
+                    Belanja Sekarang <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#categories" class="btn btn-outline">
+                    Lihat Kategori
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Pelanggan Puas</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Produk Berkualitas</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <div class="stat-number">4.9</div>
+                    <div class="stat-label">Rating Toko</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <i class="fas fa-headphones"></i>
+                <div>
+                    <div class="card-title">Audio Pro</div>
+                    <div class="card-price">Mulai Rp 299K</div>
+                </div>
+            </div>
+            <div class="floating-card card-2">
+                <i class="fas fa-mobile-alt"></i>
+                <div>
+                    <div class="card-title">Smartphone</div>
+                    <div class="card-price">Terbaru 2026</div>
+                </div>
+            </div>
+            <div class="floating-card card-3">
+                <i class="fas fa-laptop"></i>
+                <div>
+                    <div class="card-title">Laptop Gaming</div>
+                    <div class="card-price">Diskon 30%</div>
+                </div>
+            </div>
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>✓ FREE SHIPPING Min. Belanja Rp 500K</span>
+            <span>✓ GARANSI RESMI 1 Tahun</span>
+            <span>✓ CICILAN 0% Hingga 12 Bulan</span>
+            <span>✓ PENGEMBALIAN 14 Hari</span>
+            <span>✓ CUSTOMER SERVICE 24/7</span>
+            <span>✓ FREE SHIPPING Min. Belanja Rp 500K</span>
+            <span>✓ GARANSI RESMI 1 Tahun</span>
+            <span>✓ CICILAN 0% Hingga 12 Bulan</span>
+            <span>✓ PENGEMBALIAN 14 Hari</span>
+            <span>✓ CUSTOMER SERVICE 24/7</span>
+        </div>
+    </div>
+
+    <!-- Best Sellers -->
+    <section class="section" id="bestsellers">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">PRODUK TERLARIS</div>
+                <h2 class="section-title">Best Sellers</h2>
+                <p class="section-desc">Produk pilihan terbaik yang paling banyak dicari dan disukai pelanggan kami.</p>
+            </div>
+            <div class="product-grid" id="bestSellersGrid">
+                <!-- Products will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories / Shop by Need -->
+    <section class="section section-alt" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">BELANJA BERDASARKAN KEBUTUHAN</div>
+                <h2 class="section-title">Shop by Need</h2>
+                <p class="section-desc">Temukan produk yang tepat sesuai kebutuhanmu.</p>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" data-cat="mobile">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Life</h3>
+                    <p>Smartphone, tablet, smartwatch & aksesoris mobile</p>
+                    <span class="category-link">Jelajahi <i class="fas fa-arrow-right"></i></span>
+                </div>
+                <div class="category-card" data-cat="work">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Work & Play</h3>
+                    <p>Laptop, desktop, monitor, dan perlengkapan kerja</p>
+                    <span class="category-link">Jelajahi <i class="fas fa-arrow-right"></i></span>
+                </div>
+                <div class="category-card" data-cat="audio">
+                    <div class="category-icon">
+                        <i class="fas fa-headphones-alt"></i>
+                    </div>
+                    <h3>Audio & Gaming</h3>
+                    <p>Headphone, speaker, earbuds, dan gear gaming</p>
+                    <span class="category-link">Jelajahi <i class="fas fa-arrow-right"></i></span>
+                </div>
+                <div class="category-card" data-cat="smart">
+                    <div class="category-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Smart Home</h3>
+                    <p>Smart TV, perangkat pintar, dan IoT devices</p>
+                    <span class="category-link">Jelajahi <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo-banner">
+        <div class="container promo-container">
+            <div class="promo-content">
+                <div class="promo-badge">LIMITED OFFER</div>
+                <h2>The Performance Series</h2>
+                <p>Diskon 20% untuk aksesoris premium yang dirancang khusus untuk power users. Jangan sampai kehabisan!</p>
+                <a href="#new" class="btn btn-primary btn-lg">
+                    Shop Now <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="promo-visual">
+                <div class="promo-price">
+                    <span class="discount">-20%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section" id="new">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">BARU DATANG</div>
+                <h2 class="section-title">New Arrivals</h2>
+                <p class="section-desc">Koleksi produk terbaru yang baru saja masuk ke gudang kami.</p>
+            </div>
+            <div class="product-grid" id="newArrivalsGrid">
+                <!-- Products will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Our Store -->
+    <section class="section section-alt about-section" id="about">
+        <div class="container about-container">
+            <div class="about-visual">
+                <div class="about-image-main">
+                    <i class="fas fa-store"></i>
+                </div>
+                <div class="about-badge">
+                    <div class="badge-icon"><i class="fas fa-award"></i></div>
+                    <div>
+                        <div class="badge-number">10+</div>
+                        <div class="badge-text">Tahun Pengalaman</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content">
+                <div class="section-label">TENTANG TOKO KAMI</div>
+                <h2 class="section-title">Kenapa Memilih TechGear.ID?</h2>
+                <p class="about-desc">
+                    TechGear.ID hadir untuk membuat teknologi lebih mudah diakses oleh semua orang.
+                    Kami menyediakan elektronik dan aksesoris berkualitas yang memberikan nilai nyata,
+                    memotong kebisingan untuk menghadirkan perangkat yang benar-benar bekerja.
+                </p>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
+                        <div>
+                            <h4>100% Original</h4>
+                            <p>Semua produk dijamin asli dan bergaransi resmi</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                        <div>
+                            <h4>Pengiriman Cepat</h4>
+                            <p>Gratis ongkir untuk pembelian di atas Rp 500K</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div>
+                            <h4>Garansi Resmi</h4>
+                            <p>Garansi 1 tahun dan layanan purna jual terbaik</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <div>
+                            <h4>Support 24/7</h4>
+                            <p>Tim customer service siap membantu kapan saja</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label">TESTIMONI</div>
+                <h2 class="section-title">Apa Kata Mereka?</h2>
+                <p class="section-desc">Ribuan pelanggan puas berbelanja di TechGear.ID. Berikut beberapa ceritanya.</p>
+            </div>
+            <div class="reviews-grid" id="reviewsGrid">
+                <!-- Reviews injected by JS -->
+            </div>
+            <div class="overall-rating">
+                <div class="rating-score">
+                    <span class="score-big">4.8</span>
+                    <div class="score-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="score-label">dari 5.0</span>
+                </div>
+                <div class="rating-bar-container">
+                    <div class="rating-row">
+                        <span>5 <i class="fas fa-star"></i></span>
+                        <div class="rating-bar"><div class="rating-fill" style="width: 78%"></div></div>
+                        <span>78%</span>
+                    </div>
+                    <div class="rating-row">
+                        <span>4 <i class="fas fa-star"></i></span>
+                        <div class="rating-bar"><div class="rating-fill" style="width: 15%"></div></div>
+                        <span>15%</span>
+                    </div>
+                    <div class="rating-row">
+                        <span>3 <i class="fas fa-star"></i></span>
+                        <div class="rating-bar"><div class="rating-fill" style="width: 5%"></div></div>
+                        <span>5%</span>
+                    </div>
+                    <div class="rating-row">
+                        <span>2 <i class="fas fa-star"></i></span>
+                        <div class="rating-bar"><div class="rating-fill" style="width: 1%"></div></div>
+                        <span>1%</span>
+                    </div>
+                    <div class="rating-row">
+                        <span>1 <i class="fas fa-star"></i></span>
+                        <div class="rating-bar"><div class="rating-fill" style="width: 1%"></div></div>
+                        <span>1%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container newsletter-container">
+            <div class="newsletter-content">
+                <h2>Gabung di Newsletter Kami</h2>
+                <p>Dapatkan info produk baru, promo eksklusif, dan diskon spesial langsung di inbox-mu.</p>
+            </div>
+            <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Terima kasih sudah berlangganan! 🎉');">
+                <input type="email" placeholder="Masukkan email kamu..." required>
+                <button type="submit" class="btn btn-primary">
+                    Subscribe <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col footer-brand-col">
+                <div class="footer-brand">
+                    <i class="fas fa-bolt"></i>
+                    <span>TechGear<span>.ID</span></span>
+                </div>
+                <p class="footer-desc">
+                    Toko elektronik terlengkap dan terpercaya di Indonesia.
+                    Menyediakan produk berkualitas dengan harga terbaik.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Belanja</h4>
+                <ul>
+                    <li><a href="#bestsellers">Best Sellers</a></li>
+                    <li><a href="#new">New Arrivals</a></li>
+                    <li><a href="#categories">Kategori</a></li>
+                    <li><a href="#">Flash Sale</a></li>
+                    <li><a href="#">Voucher</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Bantuan</h4>
+                <ul>
+                    <li><a href="#">Cara Belanja</a></li>
+                    <li><a href="#">Pembayaran</a></li>
+                    <li><a href="#">Pengiriman</a></li>
+                    <li><a href="#">Pengembalian</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kontak</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</li>
+                    <li><i class="fas fa-phone"></i> +62 21 1234 5678</li>
+                    <li><i class="fas fa-envelope"></i> hello@techgear.id</li>
+                    <li><i class="fas fa-clock"></i> Senin - Minggu, 08:00 - 22:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 TechGear.ID. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Settings</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="wa-float" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Keranjang</h3>
+            <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty">
+                <i class="fas fa-shopping-basket"></i>
+                <p>Keranjang masih kosong</p>
+                <span>Yuk, mulai belanja!</span>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="total-price" id="totalPrice">Rp 0</span>
+            </div>
+            <button class="btn btn-primary btn-block checkout-btn">
+                Checkout <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
