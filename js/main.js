@@ -1,5 +1,5 @@
 // ===== PRODUCT DATA =====
-const bestSellers = [
+const Komputer = [
     {
         id: 1,
         name: 'FitWatch XDH Fitness Smart Watch',
